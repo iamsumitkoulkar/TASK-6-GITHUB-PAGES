@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sumit Koulkar | AWS DevOps Engineer</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Home */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 650px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Sections */
+
+section {
+    padding: 70px 10%;
+}
+
+section h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 35px;
+    font-size: 32px;
+}
+
+.about p {
+    text-align: center;
+    line-height: 2;
+    color: #cbd5e1;
+}
+
+/* Skills */
+
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #334155;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* Education */
+
+.education {
+    text-align: center;
+    line-height: 2.2;
+    color: #cbd5e1;
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+    line-height: 2.5;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+@media(max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+
+<h2>Sumit Koulkar</h2>
+
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<!-- Home Section -->
+
+<div class="hero" id="home">
+
+<h1>Hi, I'm Sumit Koulkar</h1>
+
+<h2>AWS & DevOps Engineer</h2>
+
+<p>
+Entry-Level Cloud Engineer passionate about AWS,
+DevOps, Cloud Computing, Automation and CI/CD.
+I enjoy building scalable and secure cloud infrastructure.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+<!-- About -->
+
+<section class="about" id="about">
+
+<h2>About Me</h2>
+
+<p>
+Hello! I'm Sumit Koulkar from Pune, Maharashtra.
+
+I am a Computer Science graduate and an aspiring
+AWS & DevOps Engineer.
+
+I have hands-on project experience with AWS,
+Docker, Kubernetes, Terraform, Jenkins, Linux
+and CI/CD automation.
+
+My goal is to build secure, scalable and
+production-ready cloud infrastructure.
+</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="skills-container">
+
+<div class="card">
+<h3>AWS Cloud</h3>
+<p>EC2, S3, RDS, IAM, VPC, CloudWatch, Route53, Lambda</p>
+</div>
+
+<div class="card">
+<h3>DevOps Tools</h3>
+<p>Docker, Kubernetes, Terraform, Jenkins, Ansible</p>
+</div>
+
+<div class="card">
+<h3>Programming</h3>
+<p>Python, Bash, SQL</p>
+</div>
+
+<div class="card">
+<h3>CI/CD</h3>
+<p>Git, GitHub, GitHub Actions, Jenkins</p>
+</div>
+
+<div class="card">
+<h3>Monitoring</h3>
+<p>Prometheus, Grafana, AWS CloudWatch</p>
+</div>
+
+<div class="card">
+<h3>Networking</h3>
+<p>TCP/IP, DNS, Load Balancing, NAT, HTTPS</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2>My Projects</h2>
+
+<div class="projects-container">
+
+<div class="card">
+
+<h3>Real-Time Monitoring Dashboard</h3>
+
+<p>
+Built an AWS EC2 monitoring solution using
+Prometheus, Grafana and Node Exporter.
+
+Monitored CPU, Memory, Disk and Network metrics.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Three-Tier AWS Architecture</h3>
+
+<p>
+Designed highly available AWS infrastructure
+using EC2, RDS, ALB, Auto Scaling and VPC.
+
+Used Terraform for Infrastructure as Code.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Python App CI/CD Deployment</h3>
+
+<p>
+Developed a Python Flask application and
+containerized it using Docker.
+
+Created Jenkins CI/CD pipeline integrated
+with GitHub for automated deployment.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Education -->
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="education">
+
+<h3>Bachelor of Computer Science (BCS)</h3>
+
+<p>Shri Madhavrao Patil Arts, Science and Commerce College</p>
+
+<p>CGPA: 7.82</p>
+
+<br>
+
+<h3>Higher Secondary Certificate (HSC)</h3>
+
+<p>Pratibha Niketan Vidyalaya, Murum</p>
+
+<p>Percentage: 82.83%</p>
+
+</div>
+
+</section>
+
+<!-- Certification -->
+
+<section>
+
+<h2>Certifications</h2>
+
+<div class="card">
+
+<h3>AWS Cloud Practitioner Essentials</h3>
+
+<p>January 2026</p>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="contact">
+
+<p>Email:
+<a href="mailto:sumitkoulkar214@gmail.com">
+sumitkoulkar214@gmail.com
+</a>
+</p>
+
+<p>Phone: +91-9518924616</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/sumit-koulkar/"
+target="_blank">My LinkedIn</a>
+</p>
+
+<p>
+GitHub:
+<a href="https://github.com/iamsumitkoulkar"
+target="_blank">My GitHub</a>
+</p>
+
+<p>Location: Pune, Maharashtra, India</p>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 Sumit Koulkar | AWS & DevOps Engineer</p>
+
+<p>Designed and Developed by Sumit Koulkar</p>
+
+</footer>
+
+</body>
+</html>
